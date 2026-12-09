@@ -5,16 +5,17 @@
     const gallery = [...root.querySelectorAll('section')].find(sec=>sec.querySelector('img[src*="proof-"]'));
     if(gallery && !gallery.querySelector('.proof-offer')){
       const links=document.createElement('div');links.className='proof-offer';
-      const a=document.createElement('a');a.href='#oferta';a.className='btn-cta';a.textContent='Quiero ver las ofertas disponibles';
+      const a=document.createElement('a');a.href='#oferta';a.className='btn-cta';a.textContent='Quiero ver la oferta';
       links.append(a);gallery.append(links);
     }
     root.querySelectorAll('a,button').forEach(el => {
       if (el.closest('[data-offer-card], [data-faq-root],footer')) return;
       const text = el.textContent.trim();
-      if (!/^Quiero (ver las ofertas disponibles|elegir mi programa ahora)/i.test(text)) return;
+      if (!/^Quiero (ver las ofertas disponibles|ver la oferta|elegir mi programa ahora)/i.test(text)) return;
       if (el.tagName==='A') {
         if (el.getAttribute('href') !== '#oferta') el.setAttribute('href','#oferta');
         el.removeAttribute('target');
+        if (text === 'Quiero ver las ofertas disponibles' || text === 'Quiero elegir mi programa ahora') el.textContent = 'Quiero ver la oferta';
       } else el.dataset.cleanOffer = '1';
     });
     root.querySelectorAll('section.section-caramel-bg span').forEach(el=>{

@@ -35,8 +35,7 @@
 
 
 (function(){
-  var URL_7  = 'https://pay.hotmart.com/J106838206O?checkoutMode=10';
-  var URL_17 = 'https://pay.hotmart.com/H106852536R?checkoutMode=10';
+  var URL_PRO = 'https://pay.hotmart.com/H106852536R?checkoutMode=10';
 
   var CARDS_STYLE = ''
     + '<style>'
@@ -114,28 +113,13 @@
 
   var CARDS_HTML = CARDS_STYLE
     + '<div class="rp-head">'
-    +   '<span class="rp-eyebrow">Compara los planes</span>'
-    +   '<h2>Elige tu plan</h2>'
+    +   '<span class="rp-eyebrow">Oferta disponible</span>'
+    +   '<h2>Accede a Rebanadas de Pastel PRO</h2>'
     +   '<div class="rp-social"><span class="ico">👩‍🍳</span><span>Únete a las +2.000 mujeres que ya están generando ingresos con este método</span></div>'
     + '</div>'
     + '<div class="rp-cards">'
-    +   '<div data-offer-card class="rp-card"><div class="rp-cover rp-cover-basic rp-generated"><img src="./assets/mockup-plan-inicial.webp" width="1080" height="720" loading="lazy" decoding="async" alt="Bases de Pastelería Profesional: material digital"></div>'
-    +     '<div class="rp-kicker"><span class="rp-tag">PLAN INICIAL</span></div>'
-    +     '<h3 class="rp-title">Bases de Pastelería Profesional</h3>'
-    +     '<p class="rp-sub">Aprende a preparar masas y cremas y a montar pasteles paso a paso.</p>'
-    +     '<div class="rp-stack"><p class="rp-receive">Qué recibes</p>'
-    +       '<ul>'
-    +         '<li><span class="ck"></span><span class="rp-item-text"><strong>Bases de Pastelería Profesional</strong><small>Masas, cremas y técnicas de montaje y acabado, explicadas paso a paso.</small></span><span class="val">valor <s>US$47</s></span></li>'
-    +       '</ul>'
-    +       '<hr/>'
-    +       '<div class="total"><span>Valor total del contenido</span><s>US$47</s></div>'
-    +       '<div class="final"><span class="lbl">Precio de hoy</span><span class="price">US$7</span></div>'
-    +       '<div class="save">Ahorras US$40 · Pago único</div>'
-    +     '</div>'
-    +     '<a href="' + URL_7 + '" target="_blank" rel="noopener" data-offer-btn="7" class="rp-cta secondary">Quiero empezar ahora</a>'
-    +   '</div>'
     +   '<div data-offer-card class="rp-card pro"><div class="rp-cover rp-cover-pro rp-generated"><img src="./assets/mockup-plan-pro.webp" width="1080" height="720" loading="lazy" decoding="async" alt="Rebanadas de Pastel PRO, Bases de Pastelería Profesional y Método Repostería Rentable"></div>'
-    +     '<div class="rp-kicker"><span class="rp-tag">PLAN PRO</span><span class="rp-badge">⭐ MÁS COMPLETO</span></div>'
+    +     '<div class="rp-kicker"><span class="rp-tag">PLAN PRO</span><span class="rp-badge">⭐ PACK COMPLETO</span></div>'
     +     '<h3 class="rp-title">Rebanadas de Pastel PRO</h3>'
     +     '<p class="rp-sub">Prepara rebanadas para vender desde casa con recetas y guías de precios, producción y marca.</p>'
     +     '<div class="rp-stack"><p class="rp-receive">Qué recibes</p>'
@@ -153,10 +137,10 @@
     +       '</ul>'
     +       '<hr/>'
     +       '<div class="total"><span>Valor total del contenido</span><s>US$211</s></div>'
-    +       '<div class="final"><span class="lbl">Precio de hoy</span><span class="price">US$17</span></div>'
-    +       '<div class="save">Ahorras US$194 · Pago único</div>'
+    +       '<div class="final"><span class="lbl">Precio de hoy</span><span class="price">US$ 19,90</span></div>'
+    +       '<div class="save">Ahorras US$ 191,10 · Pago único</div>'
     +     '</div>'
-    +     '<a href="' + URL_17 + '" target="_blank" rel="noopener" data-offer-btn="17" class="rp-cta">Quiero la versión PRO</a>'
+    +     '<a href="' + URL_PRO + '" target="_blank" rel="noopener" data-offer-btn="19.90" class="rp-cta">Quiero la versión PRO</a>'
     +   '</div>'
     + '</div>';
 
@@ -172,7 +156,7 @@
     ['¿Necesito experiencia previa en repostería?', 'No, el método está diseñado para principiantes. Aprenderás paso a paso, desde las bases hasta las técnicas profesionales, sin necesidad de conocimiento previo.'],
     ['¿Cuánto tiempo necesito dedicar al día?', 'Con solo 1 hora libre al día es suficiente para avanzar en el método y empezar a preparar tus primeras rebanadas.'],
     ['¿Necesito comprar equipos o ingredientes caros?', 'No. Todas las recetas están pensadas para prepararse con utensilios básicos de cocina e ingredientes accesibles, sin inversión inicial.'],
-    ['¿Cómo recibo el curso después de comprar?', 'Recibes acceso inmediato a tu Guía Completa Bases de Pastelería Profesional, con diseño profesional, recetas ilustradas paso a paso y técnicas explicadas con claridad. Todo directo a tu correo electrónico, listo para descargar y consultar cuando quieras — incluso sin conexión a internet.'],
+    ['¿Cómo recibo el curso después de comprar?', 'Recibes acceso inmediato a los materiales de Rebanadas de Pastel PRO, con diseño profesional, recetas ilustradas paso a paso y técnicas explicadas con claridad. Todo directo a tu correo electrónico, listo para descargar y consultar cuando quieras — incluso sin conexión a internet.'],
     ['¿Cómo consigo mis primeras clientas si no conozco a nadie?', 'Es más simple de lo que parece. El método te enseña a empezar por tu círculo más cercano — vecinas, familiares, grupos de WhatsApp y redes sociales — usando mensajes simples que generan curiosidad sin sonar a venta forzada. La mayoría de nuestras alumnas consiguió sus primeras clientas mostrando fotos de sus primeras rebanadas en su propio estado de WhatsApp o Instagram, sin gastar en publicidad.'],
     ['¿Funciona en mi país?', 'Sí. Al ser un material digital descargable, puedes acceder desde cualquier país de Latinoamérica y aplicar el método sin importar dónde vivas.'],
     ['¿Cómo puedo pagar?', 'Puedes pagar al contado o con tarjeta de crédito, de forma 100% segura. Tu acceso se libera de inmediato después de confirmado el pago.'],
