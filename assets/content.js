@@ -137,10 +137,10 @@
     +       '</ul>'
     +       '<hr/>'
     +       '<div class="total"><span>Valor total del contenido</span><s>US$211</s></div>'
-    +       '<div class="final"><span class="lbl">Precio de hoy</span><span class="price">US$ 19,90</span></div>'
-    +       '<div class="save">Ahorras US$ 191,10 · Pago único</div>'
+    +       '<div class="final"><span class="lbl">Precio de hoy</span><span class="price">US$ 5</span></div>'
+    +       '<div class="save">Ahorras US$ 206 · Pago único</div>'
     +     '</div>'
-    +     '<a href="' + URL_PRO + '" target="_blank" rel="noopener" data-offer-btn="19.90" class="rp-cta">Quiero la versión PRO</a>'
+    +     '<a href="' + URL_PRO + '" target="_blank" rel="noopener" data-offer-btn="5.00" class="rp-cta">Quiero la versión PRO</a>'
     +   '</div>'
     + '</div>';
 
