@@ -5,7 +5,7 @@
     const gallery = [...root.querySelectorAll('section')].find(sec=>sec.querySelector('img[src*="proof-"]'));
     if(gallery && !gallery.querySelector('.proof-offer')){
       const links=document.createElement('div');links.className='proof-offer';
-      const a=document.createElement('a');a.href='#oferta';a.className='btn-cta';a.textContent='Quiero ver la oferta';
+      const a=document.createElement('a');a.href='#oferta';a.className='btn-cta';a.textContent='Ver los planes';
       links.append(a);gallery.append(links);
     }
     root.querySelectorAll('a,button').forEach(el => {
