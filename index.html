@@ -30,8 +30,7 @@ keys.forEach(function(k){if(params.get(k))saved[k]=params.get(k)});
 try{localStorage.setItem("focoflow_utms",JSON.stringify(saved))}catch(e){}
 function cookie(n){var m=document.cookie.match(new RegExp("(^| )"+n+"=([^;]+)"));return m?m[2]:null}
 function send(name){var p=JSON.stringify({config_id:CFG,event_name:name,event_id:"ff-"+Date.now()+"-"+Math.random().toString(36).slice(2,10),url:location.href,referrer:document.referrer,utms:saved,fbp:cookie("_fbp"),fbc:cookie("_fbc")||(params.get("fbclid")?"fb.1."+Date.now()+"."+params.get("fbclid"):null),content_name:document.title});
-if(navigator.sendBeacon)navigator.sendBeacon(EP,new Blob([p],{type:"application/json"}));
-else fetch(EP,{method:"POST",headers:{"content-type":"application/json"},body:p,keepalive:true}).catch(function(){})}
+fetch(EP,{method:"POST",headers:{"content-type":"text/plain"},body:p,keepalive:true,mode:"cors"}).catch(function(){})}
 window.focoflowPixel={track:send};
 send("PageView");send("ViewContent");
 function decorate(){var sck=["utm_source","utm_medium","utm_campaign","utm_content","utm_term"].filter(function(k){return saved[k]}).map(function(k){return k+"="+encodeURIComponent(saved[k])}).join("&");
